@@ -1,53 +1,41 @@
-# MaxConverter Tools
+# MaxConverter.net — Client-Side Developer, Security & QA Converters
 
-**100% client-side, privacy-first browser converters and developer utilities.** All parsing and conversion run locally in your browser—no scan outputs, security reports, or data files are uploaded to any server.
+A curated directory and documentation index for the free, 100% browser-based file, log, API, and timestamp converters on **[MaxConverter.net](https://www.maxconverter.net/)**.
 
-**Website:** [https://www.maxconverter.net/](https://www.maxconverter.net/)
-
----
-
-## Security & Penetration Testing Converters
-
-### 1. Nmap XML to CSV / Excel Converter
-- **Tool URL:** [https://www.maxconverter.net/p/nmap-xml-to-csv-excel-converter.html](https://www.maxconverter.net/p/nmap-xml-to-csv-excel-converter.html)
-- Parse Nmap XML scan results (`-oX`) directly in the browser and export clean **CSV** or **Excel (.xlsx)** spreadsheets with host IPs, hostnames, ports, protocols, states, services, versions, and NSE script output.
-
-#### Nmap `-oX` Usage Examples
-```bash
-# Standard service & version detection scan with XML output
-nmap -sV -sC -oX scan_results.xml 192.168.1.0/24
-
-# Full TCP port scan with OS detection saved as XML
-nmap -p- -O -T4 -oX full_scan.xml target.example.com
-
-# Output all formats at once (Normal, XML, and Grepable)
-nmap -sV -oA network_audit 10.0.0.0/24
-# Open the generated network_audit.xml file in the converter
-```
-
-### 2. Burp Suite XML to CSV / Excel Converter
-- **Tool URL:** [https://www.maxconverter.net/p/burp-xml-to-csv-excel-converter.html](https://www.maxconverter.net/p/burp-xml-to-csv-excel-converter.html)
-- Convert exported Burp Suite Pro / Community issue XML files and HTTP history XML exports into structured **CSV** and **Excel** tables for client reporting, triage, and vulnerability tracking.
-- In Burp Suite: select issues or target items -> **Report selected issues** -> choose **XML** format -> open the exported `.xml` file locally in the converter.
+Every utility listed below runs locally inside your browser using native Web APIs and SheetJS — sensitive scan reports, HTTP archive cookies, load-test logs, and API specs are never uploaded to a remote server.
 
 ---
 
-## Developer & Community Utilities
+## Live Developer, Security & QA Tools
 
-### 3. Bulk Discord Timestamp Converter
-- **Tool URL:** [https://www.maxconverter.net/p/bulk-discord-timestamp-converter.html](https://www.maxconverter.net/p/bulk-discord-timestamp-converter.html)
-- Convert lists of dates/times or Unix epoch timestamps in bulk into ready-to-paste Discord dynamic timestamp tags (`<t:UNIX:F>`, `<t:UNIX:R>`, `<t:UNIX:t>`, etc.) with timezone support.
-
-### 4. Developer Tools Suite (JSON, CSV, Base64 & More)
-- **Tool URL:** [https://www.maxconverter.net/p/developer-tools.html](https://www.maxconverter.net/p/developer-tools.html)
-- Browser-based utilities including:
-  - **JSON ↔ CSV** conversion and formatting/validation
-  - **Base64** encoding and decoding
-  - Text, timestamp, and developer data transformation tools
+| Tool | Category | Key Capabilities | Live URL |
+| :--- | :--- | :--- | :--- |
+| **HAR (`.har`) to CSV & Excel Converter** | Web Performance / QA | Multi-`.har` merge, waterfall timings (DNS/SSL/TTFB/Receive), status/type/domain filters, slowest/largest sorting, sensitive query-param redaction, 3-sheet `.xlsx` + CSV + Markdown | [Open Tool](https://www.maxconverter.net/p/har-to-csv-excel-converter.html) |
+| **JMeter `.jtl` to CSV & Excel Converter** | Load Testing / QA | Auto-detects CSV & XML `.jtl` logs, multi-file merge, per-endpoint Avg/Min/P50/P90/P95/P99/Max latency, error rates & throughput, 3-sheet `.xlsx` + CSV + Markdown | [Open Tool](https://www.maxconverter.net/p/jmeter-jtl-to-csv-excel-converter.html) |
+| **OpenAPI / Swagger to CSV & Excel Converter** | API Engineering | Parses OpenAPI 3.x & Swagger 2.0 (YAML/JSON) into endpoint matrices, auth/tag/method filters, schema inventory, 3-sheet `.xlsx` + CSV + Markdown | [Open Tool](https://www.maxconverter.net/p/openapi-swagger-to-csv-excel-converter.html) |
+| **Unix & Epoch Timestamp Converter** | Date & Time | Live ticking Unix clock, bidirectional seconds/ms/microseconds/nanoseconds conversion, bulk batch list to CSV/Excel, IANA timezone comparison & code snippets | [Open Tool](https://www.maxconverter.net/p/unix-timestamp-converter.html) |
+| **Burp Suite XML to CSV & Excel Converter** | AppSec / Pentesting | Parses Burp Suite Pro/Community XML exports, severity & confidence filters, host rollup, Base64 request/response metadata, 3-sheet `.xlsx` + CSV + Markdown | [Open Tool](https://www.maxconverter.net/p/burp-xml-to-csv-excel-converter.html) |
+| **Nmap XML to CSV & Excel Converter** | Network Security | Parses Nmap `-oX` XML scans, multi-file merge, open/filtered/TCP/UDP filters, OS guess & NSE script outputs, 3-sheet `.xlsx` + CSV + Markdown | [Open Tool](https://www.maxconverter.net/p/nmap-xml-to-csv-excel-converter.html) |
+| **Bulk Discord Timestamp Converter** | Community / Scheduling | Converts bulk event lists into Discord `<t:UNIX:FORMAT>` tags across all 7 styles, announcement templates, CSV export & shareable URL hash | [Open Tool](https://www.maxconverter.net/p/bulk-discord-timestamp-converter.html) |
 
 ---
 
-## Why Client-Side?
-- **Zero server uploads:** Sensitive Nmap infrastructure scans, Burp Suite vulnerability reports, and internal payloads never leave your machine.
-- **Instant processing:** Powered by browser-native JavaScript and DOM/XML APIs.
-- **Cross-platform:** Works on Windows, macOS, and Linux without installing Python, Ruby, or external dependencies.
+## Browse More Tools
+
+- **[MaxConverter.net Homepage](https://www.maxconverter.net/)** — Audio, Video, Image, Document, and Developer Converters
+- **[Developer Tools Hub](https://www.maxconverter.net/p/developer-tools.html)** — All browser-side developer, security, and QA utilities in one place
+
+---
+
+## Privacy & Architecture
+
+- **100% Client-Side Execution:** All XML, JSON, YAML, CSV, and `.har` parsing happens locally in browser memory.
+- **No Account Required:** Free to use with no signup or file upload limits imposed by a backend server.
+- **Multi-Format Exports:** Standardized 3-sheet Excel (`.xlsx`), RFC 4180 UTF-8 CSV, and Markdown tables ready for Jira, GitHub, and Notion.
+
+---
+
+## Maintainer
+
+Built and maintained by **[Birendra Sunar](https://birendrasunar.com.np)**.
+Support & feedback: `support@maxconverter.net`
